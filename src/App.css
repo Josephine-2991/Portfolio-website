@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+  /* margin: 0;
+  padding: 0; */
+  box-sizing: border-box;
+}
+
+
+:root{
+  --primary-color: #007BFF;
+  --white-color: #fff;
+  --primary-white-color: #f9faf4;
+  --primary-gray-color: #828282;
+  --secondary-gray-color: #333333;
+  --tertiary-gray-color: #25282B;
+  --mid-gray-color: #484B4D;
+  --primary-yellow-color: #FDC435;
+  --primary-green-color: #22c55e;
+  --primary-red-color: #ef4444;
+
+
+  
+  font-family: "Roboto", sans-serif;
+}
+
+body{
+  background-color: var(--primary-white-color);
+}
