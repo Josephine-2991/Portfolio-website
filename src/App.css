@@ -5,7 +5,7 @@
 
 *{
   /* margin: 0;
-  padding: 0; */
+  padding: 0;  */
   box-sizing: border-box;
 }
 
@@ -13,7 +13,7 @@
 :root{
   --primary-color: #007BFF;
   --white-color: #fff;
-  --primary-white-color: #f9faf4;
+  --primary-white-color: #FFFEFE;
   --primary-gray-color: #828282;
   --secondary-gray-color: #333333;
   --tertiary-gray-color: #25282B;
@@ -21,6 +21,8 @@
   --primary-yellow-color: #FDC435;
   --primary-green-color: #22c55e;
   --primary-red-color: #ef4444;
+  --primary-orange-color: #FF6B2B;
+  --primary-black-color:#18181B;
 
 
   
@@ -29,4 +31,6 @@
 
 body{
   background-color: var(--primary-white-color);
+  overflow: hidden;
+  
 }

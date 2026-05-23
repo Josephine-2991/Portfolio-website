@@ -1,8 +1,8 @@
 import React from 'react'
 
-function Button({ text, color, bgcolor, borderRadius}) {
+function Button({ onClick, text, color, bgcolor, borderRadius}) {
   return (
-    <button className={`border-1 border-black  ${borderRadius} ${bgcolor} button px-4 py-1 ${color} font-light`}>{text}</button>
+    <button onClick={onClick} className={`border-1 border-zinc-400  ${borderRadius} ${bgcolor} button px-[40px] py-4 ${color} font-light text-sm`}>{text}</button>
   )
 }
 
