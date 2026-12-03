@@ -8,7 +8,7 @@ function Header() {
   const navigate = useNavigate();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  const navigation = ['About', 'Projects', 'Services','Contact'];
+  const navigation = ['Services', 'Work', 'About', 'Reviews', 'Blog','Contact'];
 
   const handleNavigation = (nav) => {
     navigate(nav === "Home" ? "/" : `/${nav.toLowerCase()}`);
@@ -16,7 +16,7 @@ function Header() {
   }
 
   return (
-    <header className="flex border-b-1 border-gray-200 flex-row justify-between items-center py-4 fixed px-[2rem] md:px-[130px] mb-[20px] bg-white left-0 right-0">
+    <header className="flex border-b-1 border-gray-200 flex-row justify-between items-center py-4 fixed px-[20px] md:px-[130px] mb-[20px] bg-white left-0 right-0">
 
       <span className="text-sm font-bold">
       jose<span className="text-[var(--primary-orange-color)]">phine</span>
@@ -77,11 +77,13 @@ function Header() {
           ))}
 
           <div className='flex flex-col'>
-              <div className='border-b-1 border-zinc-200 mb-[8px]'></div>
-              <button className='flex md:flex-row items-center gap-2 w-[115px] font-medium bg-[var(--primary-orange-color)] z-10 text-sm text-white px-4 py-3 rounded-full hover:bg-[var(--primary-orange-color)] hover:text-white'>
-                  Hire me
-                  <img src={ForwardArrow} alt="forward arrow" />
-              </button>
+              <div className='border-b-1 border-zinc-200 mb-[8px]'>
+                
+              </div>
+                <button className='flex md:flex-row items-center gap-2 w-[115px] font-medium bg-[var(--primary-orange-color)] z-10 text-sm text-white px-4 py-3 rounded-full hover:bg-[var(--primary-orange-color)] hover:text-white'>
+                    Hire me
+                    <img src={ForwardArrow} alt="forward arrow"/>
+                </button>
           </div>
           
         </div>

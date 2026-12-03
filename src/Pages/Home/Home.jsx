@@ -6,6 +6,7 @@ import Footer from '../../components/Footer/Footer'
 import { createContext, useContext } from "react";
 import Aboutsection from '../../components/Aboutsection/Aboutsection'
 import Herotopsection from '../../components/Herotopsection/Herotopsection'
+import Services from '../../components/Services/Services'
 
 
 function Home() {
@@ -13,9 +14,10 @@ function Home() {
    
   return (
     <>  
-        <div className='flex flex-col w-full h-full'>
-            <Header/><Header />
+        <div className='w-full h-full overflow-x-hidden'>
+            <Header/>
             <Herotopsection />
+            <Services />
             <Hero />
             <Aboutsection/>
             <Contact />

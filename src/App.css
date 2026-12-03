@@ -7,6 +7,7 @@
   /* margin: 0;
   padding: 0;  */
   box-sizing: border-box;
+  /* outline: 5px solid red; */
 }
 
 
@@ -18,19 +19,28 @@
   --secondary-gray-color: #333333;
   --tertiary-gray-color: #25282B;
   --mid-gray-color: #484B4D;
+  --primary-gray-one-color: #F4F4F5;
   --primary-yellow-color: #FDC435;
   --primary-green-color: #22c55e;
   --primary-red-color: #ef4444;
   --primary-orange-color: #FF6B2B;
+  --primary-light-orange-color: #FFF0E9;
   --primary-black-color:#18181B;
+  --primary-light-white-color: #FAFAFA;
+  --primary-card-white-color: #FEFFFF;
+  --primary-card-off-white-color: #FAF9FA;
+  --primary-light-gray-color: #E4E4E7;
+ 
+
 
 
   
   font-family: "Roboto", sans-serif;
+  
 }
 
 body{
   background-color: var(--primary-white-color);
-  overflow: hidden;
+  
   
 }
