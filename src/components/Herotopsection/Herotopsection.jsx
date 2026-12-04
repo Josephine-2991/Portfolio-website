@@ -174,7 +174,7 @@ function Herotopsection({ description }) {
 
           
       
-          <div className="relative flex justify-end w-[40%] h-[80%] border-1 border-[var(--primary-orange-color)]">
+          <div className="relative flex justify-end w-[40%] h-[80%]">
             <img
               src={cirledImage}
               alt="circled image"

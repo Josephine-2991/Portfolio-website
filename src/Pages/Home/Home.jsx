@@ -7,6 +7,7 @@ import { createContext, useContext } from "react";
 import Aboutsection from '../../components/Aboutsection/Aboutsection'
 import Herotopsection from '../../components/Herotopsection/Herotopsection'
 import Services from '../../components/Services/Services'
+import About from '../About/About'
 
 
 function Home() {
@@ -19,6 +20,7 @@ function Home() {
             <Herotopsection />
             <Services />
             <Hero />
+            <About/>
             <Aboutsection/>
             <Contact />
             <Footer />

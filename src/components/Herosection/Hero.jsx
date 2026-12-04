@@ -40,7 +40,7 @@ function Hero() {
   return (
     <>
       <section
-        className={`flex flex-col gap-4 px-8 pt-18 pb-6 rounded-[25px] bg-[var(--primary-white-color)] shadow-emerald-950 mb-[50px]`}
+        className={`flex flex-col gap-4 px-8 pt-18 rounded-[25px] bg-[var(--primary-white-color)] shadow-emerald-950`}
       >
         <p className="reveal text-xs font-medium md:px-16 text-accent tracking-widest uppercase mb-3 in text-[var(--primary-orange-color)]">
           Portfolio

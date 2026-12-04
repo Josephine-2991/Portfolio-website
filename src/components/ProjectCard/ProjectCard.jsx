@@ -7,7 +7,7 @@ import ProjectOne from "./../../assets/Project-One.png";
 const ProjectCard = ({title, image, tools, description, descriptionTwo, descriptionThree, maxHeight, maxWidth}) => {
     
    return (
-        <div className="flex flex-col hover:border-1 border-[var(--primary-orange-color)] rounded-[25px] shadow-emerald-950 gap-4 bg-[var(--primary-gray-one-color)] hover:shadow-emerald-950 transition-all duration-300 ease-in-out">
+        <div className="flex flex-col hover:border-1 border-[var(--primary-orange-color)] rounded-[25px] shadow-emerald-950 gap-4 bg-[var(--primary-gray-one-color)] hover:shadow-emerald-950 transition-all duration-300 ease-in-out mb-2">
             <img
                 className={`rounded-t-[25px] md:h-[350px] md:w-full`}
                 src={ProjectOne}
@@ -63,7 +63,7 @@ const ProjectCard = ({title, image, tools, description, descriptionTwo, descript
                 </p>
               )}
                 
-            <div className="flex flex-row gap-4 px-4">
+            <div className="flex flex-row gap-4 px-4 pb-4">
                 <Link to="/project-details" className="text-[var(--primary-orange-color)] text-[.9rem] font-bold hover:underline">View Project</Link>
             </div>
 
